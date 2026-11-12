@@ -7,6 +7,7 @@ ema-f1076*.txt
 # IPython notebooks
 .ipynb_checkpoints/
 .ipynb_checkpoints/*
+__pycache__/
 
 ~$*
 .~*
