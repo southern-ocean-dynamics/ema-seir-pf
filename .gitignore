@@ -1,7 +1,7 @@
 *.cfg
 f1076*.bin
 f1076*.txt
-f1076*.csv
+# f1076*.csv
 ema-f1076*.txt
 
 # IPython notebooks
