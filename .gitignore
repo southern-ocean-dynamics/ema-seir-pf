@@ -2,7 +2,7 @@
 f1076*.bin
 f1076*.txt
 # f1076*.csv
-ema-f1076*.txt
+# ema-f1076*.txt
 
 # IPython notebooks
 .ipynb_checkpoints/
